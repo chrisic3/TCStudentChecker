@@ -24,20 +24,16 @@ do
 
 if (firstName.ToLower() == "bob" || firstName.ToLower() == "sue")
 {
-    Console.WriteLine($"Welcome Professor {firstName}");
-}
-else
-{
-    Console.WriteLine($"Welcome {firstName}");
+    firstName = "Professor " + firstName;
 }
 
 if (age < 21)
 {
-    Console.WriteLine($"Please wait {21 - age} years before taking this course.");
+    Console.WriteLine($"Please wait {21 - age} years before taking this course, {firstName}.");
 }
 else
 {
-    Console.WriteLine("Thank you for taking this course.");
+    Console.WriteLine($"Welcome to the course, {firstName}.");
 }
 
 Console.ReadLine();
